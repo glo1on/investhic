@@ -33,5 +33,4 @@ To accomplish this, we employed **Supervised Learning** algorithms and **Natural
 ## Authors
 
 This project was completed in collaboration with:
-- **Glory Ndubuisi Oluavu**
 - **Carene Aouassi**
