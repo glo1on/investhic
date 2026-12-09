@@ -1,4 +1,6 @@
-# INVESTHIC: Where Financial Return Meets Social Responsibility 💵
+# INVESTHIC: Where Financial Return Meets Social Responsibility
+
+**AI4ALL Ignite AI/ML Fellowship capstone (Oct 2025 to Mar 2026)**
 
 During the AI4ALL Ignite Accelerator, we developed "INVESTHIC," a project leveraging Natural Language Processing (NLP) to promote ethical trading. This system analyzes unstructured public data to create a transparent ESG scoring framework, utilizing supervised machine learning to empower data-driven financial decisions.
 
@@ -29,8 +31,20 @@ To accomplish this, we employed **Supervised Learning** algorithms and **Natural
 * Natural Language Processing (NLP)
 * Supervised Machine Learning
 * Pandas
+* Gradio (interactive demo)
+
+## My Role
+
+I worked across the full model pipeline:
+
+* **Data sourcing:** pulled together the four Kaggle datasets above (financial news, sentiment, S&P 500 headlines, and ESG performance data)
+* **EDA:** explored coverage and sentiment patterns to find bias sources like the media overrepresentation of large corporations
+* **Feature engineering:** turned unstructured headlines and reports into model-ready features
+* **Model tuning:** trained and tuned the supervised model with fairness in mind
+* **Demo:** shipped the model as an interactive Gradio demo
 
 ## Authors
 
-This project was completed in collaboration with:
+This project was completed by:
+- **Glory Ndubuisi Oluavu** ([LinkedIn](https://www.linkedin.com/in/gloryuno))
 - **Carene Aouassi**
