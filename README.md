@@ -43,8 +43,6 @@ I worked across the full model pipeline:
 * **Model tuning:** trained and tuned the supervised model with fairness in mind
 * **Demo:** shipped the model as an interactive Gradio demo
 
-## Authors
+## Author
 
-This project was completed by:
-- **Glory Ndubuisi Oluavu** ([LinkedIn](https://www.linkedin.com/in/gloryuno))
-- **Carene Aouassi**
+**Glory Ndubuisi Oluavu** ([LinkedIn](https://www.linkedin.com/in/gloryuno)), built with a teammate during the AI4ALL Ignite Accelerator.
